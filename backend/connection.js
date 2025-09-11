@@ -29,7 +29,7 @@ mongoose.connect(url)
 console.log('task 1');
 console.log('task 2');
 //run the code by writing node connection.js in terminal
-//comes task 1 , task 2 and then database connected which means pehle pehle console run kraya
+//comes task 1 , task 2 before database connected and then database connected which means pehle console run kraya
 //fir then run hua (as we know asynchronous apne bad ko pehle chalta hai then console chlta hai)
 module.exports=mongoose;
 //by exporting we are going to use mongoose and then connection is use in UserModel.js
